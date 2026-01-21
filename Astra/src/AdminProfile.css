@@ -1,0 +1,423 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #d9d5d0;
+}
+
+.admin-profile-container {
+  display: flex;
+  height: 100vh;
+  background-color: #d9d5d0;
+}
+
+.sidebar {
+  width: 100px;
+  background-color: #1a1a1a;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.3);
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  border-bottom: 2px solid #00bcd4;
+  margin-bottom: 20px;
+}
+
+.sidebar-logo {
+  width: 80px;
+  height: auto;
+}
+
+.sidebar-nav {
+  flex: 1;
+  overflow-y: auto;
+}
+.sidebar-nav img{
+  width: 25px;
+  height: 25px;
+}
+
+.sidebar-nav ul {
+  list-style: none;
+  padding: 0 10px;
+}
+
+.sidebar-nav li {
+  margin-bottom: 15px;
+}
+
+.sidebar-nav a {
+  display: flex;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+  padding: 10px 12px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+  font-size: 12px;
+  gap: 8px;
+}
+
+.sidebar-nav a:hover {
+  background-color: #00bcd4;
+}
+
+.sidebar-footer {
+  padding: 20px 10px;
+  border-top: 1px solid #333;
+  text-align: center;
+}
+.sidebar-footer img{
+  width: 16px;
+  height: 16px;
+}
+
+.logout-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  gap: 5px;
+  font-size: 12px;
+  transition: color 0.3s;
+}
+
+.logout-link:hover {
+  color: #ff5252;
+}
+
+/* MAIN CONTENT */
+.admin-main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.admin-header h1 {
+  font-size: 28px;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.header-actions {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.search-input {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 200px;
+  font-size: 14px;
+  background-color: #f5f5f5;
+}
+
+.header-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: background-color 0.3s;
+}
+
+.icon-btn:hover {
+  background-color: #f0f0f0;
+}
+
+/* ADMIN CONTENT */
+.admin-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  grid-template-areas: 
+    "profileCard infoForm"
+    "profileCard passwordForm";
+}
+
+/* PROFILE CARD */
+.profile-card {
+  grid-area: profileCard;
+  background-color: #1a1a1a;
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.profile-header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: #00bcd4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  overflow: hidden;
+  border: 3px solid white;
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-details {
+  width: 100%;
+}
+
+.profile-details h2 {
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 5px;
+  font-weight: 400;
+}
+
+.profile-details p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.contact-info {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 20px;
+  margin-bottom: 5px;
+}
+
+.contact-info span {
+  display: block;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.email-info {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.email-value {
+  font-size: 12px;
+  color: white;
+  margin-bottom: 0;
+}
+
+/* ADMIN INFO FORM */
+.admin-info-form {
+  grid-area: infoForm;
+  background-color: #1a1a1a;
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.admin-info-form h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px 12px;
+  background-color: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 8px;
+  color: white;
+  font-size: 13px;
+  font-family: 'Poppins', sans-serif;
+  transition: border-color 0.3s;
+}
+
+.form-group input:disabled {
+  background-color: #1a1a1a;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #00bcd4;
+  background-color: #2a2a2a;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.save-btn,
+.cancel-btn,
+.edit-btn {
+  flex: 1;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-family: 'Poppins', sans-serif;
+}
+
+.save-btn {
+  background-color: #00bcd4;
+  color: white;
+}
+
+.save-btn:hover {
+  background-color: #00a8cc;
+  transform: translateY(-2px);
+}
+
+.cancel-btn {
+  background-color: #444;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background-color: #555;
+}
+
+.edit-btn {
+  width: 100%;
+  background-color: #00bcd4;
+  color: white;
+}
+
+.edit-btn:hover {
+  background-color: #00a8cc;
+  transform: translateY(-2px);
+}
+
+/* PASSWORD FORM */
+.password-form {
+  grid-area: passwordForm;
+  background-color: #1a1a1a;
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.password-form h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.change-btn {
+  width: 100%;
+  padding: 10px 20px;
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 15px;
+}
+
+.change-btn:hover {
+  background-color: #00a8cc;
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .admin-content {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "profileCard"
+      "infoForm"
+      "passwordForm";
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 120px;
+  }
+
+  .admin-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  .admin-info-form,
+  .password-form,
+  .profile-card {
+    padding: 20px;
+  }
+}

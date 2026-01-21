@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "start": "npm --prefix ./Astra run dev",
+    "dev": "npm --prefix ./Astra run dev"
+  },
+  "dependencies": {
+    "navigate": "^0.3.6",
+    "react-router-dom": "^7.11.0"
+  }
+}
